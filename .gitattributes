@@ -1,0 +1,9 @@
+* text=auto
+*.wav binary
+*.jpg binary
+*.png binary
+*.csv -text
+*.sh text eol=lf
+*.py text eol=lf
+*.metal text eol=lf
+*.mm text eol=lf

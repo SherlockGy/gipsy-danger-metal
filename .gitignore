@@ -1,0 +1,25 @@
+# 只跟踪可移植的工程与成片资产
+/build/
+/export/
+/input/
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.o
+*.d
+*.mp4
+*.mov
+*.m4v
+*.glb
+*.zip
+*.log
+*.tmp
+*.part
+*.xcuserstate
+xcuserdata/
+.idea/
+.vscode/

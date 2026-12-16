@@ -1,0 +1,4 @@
+[export 机甲导出][frame=790] 61 个运动部件，2126866 个三角面，2600133 个顶点，31 个材质分组。
+[checkGlb 动作文件校验][file=Gipsy-Danger.glb] 运动部件 61 三角面 2126866 材质分组 31
+[checkGlb 动作文件校验][file=Gipsy-Danger.glb] 抱拳特写 采样点 561 握持漂移 0.011 毫米 左拳背甲最大偏角 6.22 度
+[checkGlb 动作文件校验][file=Gipsy-Danger.glb] 完整出击 采样点 5377 握持漂移 0.011 毫米 左拳背甲最大偏角 6.22 度
