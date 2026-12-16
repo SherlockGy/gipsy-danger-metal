@@ -4,7 +4,7 @@
 
 [![危险流浪者在直升机探照灯下迎浪前行，成片第 1087 帧](docs/images/hero.jpg)](https://github.com/SherlockGy/gipsy-danger-metal/releases/tag/v1.0.0)
 
-**[下载 4K 成片 ↗](https://github.com/SherlockGy/gipsy-danger-metal/releases/download/v1.0.0/Gipsy-Danger-4K.mp4)**　·　[制作手记](docs/production.md)　·　[编译与复现](docs/reproduce.md)　·　[全部发布资产](https://github.com/SherlockGy/gipsy-danger-metal/releases/tag/v1.0.0)
+**[下载 4K 成片 ↗](https://github.com/SherlockGy/gipsy-danger-metal/releases/download/v1.0.0/Gipsy-Danger-4K.mp4)**　·　[从提示词到镜头](docs/lighting.md)　·　[制作手记](docs/production.md)　·　[编译与复现](docs/reproduce.md)　·　[全部发布资产](https://github.com/SherlockGy/gipsy-danger-metal/releases/tag/v1.0.0)
 
 渔船的舱灯熄灭，下一束白光落在机库的履带上。危险流浪者穿过闸门，没入海水，在雷光里合拳。摄影机随它往前走，绕过肩头，留在逐渐合拢的浪墙外。
 
@@ -15,6 +15,7 @@
 | 想看什么 | 打开这里 |
 | --- | --- |
 | 影片 | [4K MP4 · 729 MiB](https://github.com/SherlockGy/gipsy-danger-metal/releases/download/v1.0.0/Gipsy-Danger-4K.mp4)　H.264、AAC 双声道，保留完整音乐尾音 |
+| 提示词与布光 | [从提示词到镜头 · 机库里的光与雾](docs/lighting.md)　从国旗下的三盏灯拆解直射、散射和蒸汽，附 4 组提示词与 15 组交互对照 |
 | 模型和动作 | [GLB · 168 MiB](https://github.com/SherlockGy/gipsy-danger-metal/releases/download/v1.0.0/Gipsy-Danger.glb)　61 个运动部件，含「抱拳特写」和「完整出击」两段 96 Hz 动画 |
 | 单帧细节 | [4K 剧照 · 836 MiB](https://github.com/SherlockGy/gipsy-danger-metal/releases/download/v1.0.0/Gipsy-Danger-Stills.zip)　22 张 16 位 PNG，附[帧号与校验值](assets/gallery.csv) |
 | 运动和灯光 | [离线审片页 · 171 MiB](https://github.com/SherlockGy/gipsy-danger-metal/releases/download/v1.0.0/Gipsy-Danger-Review.zip)　8 个镜头、589 帧、6 组灯光实验，解压后打开 `review/index.html` |
